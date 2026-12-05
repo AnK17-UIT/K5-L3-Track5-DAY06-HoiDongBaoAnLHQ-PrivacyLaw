@@ -1,0 +1,10 @@
+he_thong,mo_ta,du_lieu_khach,vi_tri,ben
+app_dat_xe,"Ứng dụng và cơ sở dữ liệu vận hành: tài khoản, chuyến đi, thanh toán",ho_ten;so_dien_thoai;email;lich_su_chuyen;vi_tri,VN,CASECO
+crm_cskh,"Hồ sơ khách cho tổng đài, ghi chú khiếu nại",ho_ten;so_dien_thoai;email;khieu_nai,VN,CASECO
+cong_cu_sms,Dịch vụ gửi SMS khuyến mãi do một nhà mạng vận hành theo hợp đồng,so_dien_thoai;phan_khuc,VN,BEN_XU_LY
+kho_phan_tich,"Kho dữ liệu phân tích, chép từ app mỗi đêm",khach_id;lich_su_chuyen;vi_tri;phan_khuc,VN,CASECO
+danh_sach_quang_cao,Tệp đối tượng tải lên nền tảng quảng cáo để chạy chiến dịch,email_bam;phan_khuc,NUOC_NGOAI,BEN_THU_BA
+he_thong_ke_toan,Hóa đơn điện tử và chứng từ thanh toán,ho_ten;so_dien_thoai;hoa_don,VN,CASECO
+ghi_am_tong_dai,Ghi âm cuộc gọi khiếu nại,so_dien_thoai;ghi_am,VN,CASECO
+tap_huan_luyen_goi_y,Tập huấn luyện mô hình gợi ý điểm đến,khach_id;lich_su_chuyen;vi_tri,VN,CASECO
+sao_luu,Bản sao lưu hằng tuần của cơ sở dữ liệu vận hành,ho_ten;so_dien_thoai;email;lich_su_chuyen;vi_tri,NUOC_NGOAI,BEN_XU_LY

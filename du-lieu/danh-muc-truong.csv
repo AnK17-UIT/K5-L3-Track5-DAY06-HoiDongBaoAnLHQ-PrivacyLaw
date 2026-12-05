@@ -1,0 +1,17 @@
+truong,mo_ta,dlcn,ghi_chu
+tai_xe_id,Mã tài xế nội bộ,co_ban,Định danh gián tiếp
+ho_ten,Họ tên tài xế,co_ban,
+so_dien_thoai,Số điện thoại tài xế,co_ban,
+anh_khuon_mat,Ảnh chụp mặt đầu ca,nhay_cam,Sinh trắc học
+vector_khuon_mat,Vector đặc trưng khuôn mặt do nhà cung cấp tính,nhay_cam,Vẫn là sinh trắc học: dùng để nhận diện
+anh_cccd,Ảnh căn cước lưu từ lúc tuyển tài xế,nhay_cam,Ảnh giấy tờ tùy thân
+ket_qua_khop,"Khớp, không khớp, điểm tin cậy",co_ban,
+thoi_diem_quet,Thời điểm quét mặt,co_ban,
+toa_do_gps,Tọa độ GPS theo thời gian thực,nhay_cam,Vị trí qua dịch vụ định vị
+toc_do,Tốc độ tính từ GPS,co_ban,
+gia_toc,Gia tốc từ cảm biến điện thoại,co_ban,
+danh_ba_dien_thoai,Danh bạ trên điện thoại tài xế,co_ban,Chứa dữ liệu của người thứ ba
+danh_sach_ung_dung,Các ứng dụng cài trên điện thoại tài xế,nhay_cam,Dữ liệu theo dõi hành vi trên không gian mạng
+diem_an_toan,"Điểm an toàn tuần, 0–100",co_ban,Dữ liệu suy ra
+muc_uu_tien,Mức ưu tiên xếp chuyến,co_ban,Ảnh hưởng thu nhập
+thu_nhap_tuan,Thu nhập tuần của tài xế,co_ban,

@@ -1,0 +1,8 @@
+truong,tan_suat,nguon
+anh_khuon_mat,mỗi đầu ca,Module FaceCheck
+toa_do_gps,mỗi 1 giây khi app mở,Module SafeScore
+toc_do,mỗi 1 giây,Module SafeScore
+gia_toc,50 lần mỗi giây,Module SafeScore
+danh_ba_dien_thoai,mỗi lần mở app,"SDK phân tích bên thứ ba, bật mặc định"
+danh_sach_ung_dung,mỗi ngày,"SDK phân tích bên thứ ba, bật mặc định"
+thoi_diem_quet,mỗi đầu ca,Module FaceCheck

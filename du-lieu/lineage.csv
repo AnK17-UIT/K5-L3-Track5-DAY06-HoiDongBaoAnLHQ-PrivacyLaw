@@ -1,0 +1,10 @@
+tu,den,ghi_chu
+app_dat_xe,crm_cskh,đồng bộ hồ sơ khách mỗi giờ
+app_dat_xe,kho_phan_tich,ETL mỗi đêm
+app_dat_xe,he_thong_ke_toan,xuất hóa đơn sau mỗi chuyến
+app_dat_xe,sao_luu,sao lưu hằng tuần lên đám mây vùng Singapore
+crm_cskh,cong_cu_sms,danh sách nhận khuyến mãi
+crm_cskh,ghi_am_tong_dai,gắn mã khách vào bản ghi âm
+kho_phan_tich,danh_sach_quang_cao,tệp đối tượng hằng tháng
+kho_phan_tich,tap_huan_luyen_goi_y,ảnh chụp dữ liệu mỗi quý
+kho_phan_tich,file_excel_doi_tac,"một nhân viên xuất Excel gửi đối tác bảo hiểm, tháng 9/2026"

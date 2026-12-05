@@ -131,3 +131,36 @@ python3 scripts/kiem_dpia.py
 Sơ đồ luồng ở `ket-qua/dpia-tom-tat.md`. Dòng `!` là gợi ý của máy (ví dụ "có chặng ra nước ngoài nhưng chưa có rủi ro CHUYEN_NUOC_NGOAI"); dòng `✗` là lỗi phải sửa.
 
 Câu hỏi để thảo luận trong nhóm: nếu tài xế không đồng ý quét mặt thì không nhận được chuyến, sự đồng ý đó có tự nguyện không? Nếu không, mục đích này dựa trên cơ sở nào?
+
+### Bổ sung · Khi dữ liệu sinh trắc bị lộ
+
+`dpia.md` mục 5 có dòng kế hoạch xử lý vi phạm. Nghị định 356:
+
+| Việc | Hạn, mẫu | Căn cứ |
+|---|---|---|
+| Báo chủ thể bị ảnh hưởng (vị trí, sinh trắc) | 72 giờ kể từ khi phát hiện | Điều 29.1.a |
+| Thông báo cơ quan chuyên trách | Mẫu 08: tính chất vụ việc, loại và số lượng dữ liệu, đầu mối, hậu quả, biện pháp | Điều 28 |
+| Lưu hồ sơ vi phạm | Ít nhất 5 năm sau khi khắc phục | Điều 29.1.c |
+
+Bên xử lý (FaceCheck) phải báo bên kiểm soát (CaseCo) để CaseCo kịp hạn. `kiem_dpia` cảnh báo nếu luồng có dữ liệu nhạy cảm mà mục 5 chưa có "72 giờ".
+
+### Bổ sung · Mỗi thiếu sót trong DPIA có một khung phạt
+
+Nghị định 330/2026, mức cho tổ chức (cá nhân bằng 1/2). Theo bản tóm tắt toàn văn; đối chiếu bản ký trước khi trích dẫn.
+
+| Thiếu sót | Điều | Khung |
+|---|---|---|
+| Không có đồng ý hợp lệ, gộp đồng ý | 43 | 30–50 triệu |
+| Im lặng coi là đồng ý; xử lý sau yêu cầu dừng | 43 | 50–70 triệu |
+| Trễ hạn thực hiện yêu cầu của chủ thể | 44 | 30–40 triệu |
+| Không thông báo vi phạm; báo sau 72 giờ | 54 | 20–40 / 40–60 triệu |
+| Không lập, nộp hồ sơ DPIA | 55 | 20–30 triệu, buộc dừng xử lý |
+| Chuyển ra nước ngoài thiếu hồ sơ / thiếu hợp đồng | 56 | 30–50 / 50–100 triệu |
+| Nhận diện mặt tự động để lập hồ sơ, không đồng ý | 71 | 30–50 triệu |
+
+### Câu hỏi debrief
+
+1. CaseCo đề xuất: "FaceCheck là startup dưới 5 năm, được miễn DPIA theo Nghị định 356 Điều 41." Đúng hay sai, vì sao?
+2. Nếu FaceCheck phát hiện lộ vector khuôn mặt lúc 22h thứ Sáu, CaseCo phải báo tài xế trước lúc nào?
+3. DPIA đạt có đủ để đưa FaceCheck vào chạy theo Luật Trí tuệ nhân tạo 134/2025 không?
+

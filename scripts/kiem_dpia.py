@@ -149,6 +149,8 @@ def main():
     trong = sum(d.count("…") for d in dong)
     if trong:
         loi.append(f"dpia.md còn {trong} chỗ “…” chưa điền")
+    if nhay and not re.search(r"72\s*giờ", dpia.split("## 5", 1)[-1].split("## 6", 1)[0]):
+        canh_bao.append("luồng có dữ liệu sinh trắc/vị trí nhưng mục 5 chưa nêu hạn 72 giờ báo tài xế khi lộ dữ liệu (Nghị định 356, Điều 29)")
     m = re.search(r"\*\*Kết luận:\*\*\s*([A-Z_]+)", dpia)
     kl = m.group(1) if m else ""
     if kl not in KET_LUAN:

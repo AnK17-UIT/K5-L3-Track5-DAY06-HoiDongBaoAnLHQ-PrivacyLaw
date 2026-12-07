@@ -33,4 +33,4 @@ Phiếu đối soát chỉ cần cờ chênh lệch tài khoản. Hiển thị t
 
 ## 6 · Kết luận
 
-Đề xuất chấp nhận có điều kiện cho thử nghiệm trên bản sao giới hạn quyền. Trước khi gộp thật, thử hoàn tác một ca ghép sai, kiểm tra quyền xem tài khoản và chốt vùng lưu, hạn xóa phiếu. Người ký đề xuất là Trưởng nhóm Quản lý tài xế theo catalog Day03. Bảo đối chiếu chức danh với Charter, RACI và bảng phân loại trước khi nhóm ký.
+Đề xuất chấp nhận có điều kiện cho thử nghiệm trên bản sao giới hạn quyền. Trước khi gộp thật, thử hoàn tác một ca ghép sai, kiểm tra quyền xem tài khoản và chốt vùng lưu, hạn xóa phiếu. Người ký đề xuất là Trưởng nhóm Quản lý tài xế (cùng Trưởng khối Tài chính cho phần tài khoản nhận tiền) — đã đối chiếu thống nhất với Charter Ngày 6, bảng RACI và phân loại dữ liệu (không giao Owner cho IT/Data Engineering).

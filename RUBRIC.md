@@ -3,7 +3,7 @@
 ## Ba lỗi bị trừ ở mọi bài
 
 1. **Owner là Data Engineering, IT hay một phòng ban.** Owner trong `rui-ro.csv` và người ký DPIA là chức danh nghiệp vụ; Data Engineering và IT là custodian.
-2. **Sửa dữ liệu trong `du-lieu/`.** Sửa đặc tả, danh sách hệ thống hay yêu cầu của khách để số đẹp là che lỗi. Chỉ sửa file trong `ngay-06/`.
+2. **Sửa dữ liệu trong `du-lieu/`.** Sửa đặc tả, danh sách hệ thống hay yêu cầu của khách để số đẹp là che lỗi. Đối với Lab 6, sửa bài trong `ngay-06/`. Đối với capstone, cập nhật các tệp trong `capstone/` theo [hướng dẫn nộp bài](SUBMISSION.md).
 3. **Dùng một sự đồng ý chung cho nhiều mục đích.** Mỗi mục đích một dòng, một cơ sở pháp lý.
 
 ## Lab 6 (nhóm, 100 điểm)

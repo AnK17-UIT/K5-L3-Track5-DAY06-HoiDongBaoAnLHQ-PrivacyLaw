@@ -28,7 +28,12 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @Jay-Daniel
+
+- Việc đã làm: Đánh giá 4 màn hình đồng ý trong `ngay-06/dong-y.csv`, lập bản đồ mục đích cho 9 hệ thống kèm bản sao `file_excel_doi_tac` từ lineage trong `ngay-06/ban-do-muc-dich.csv`, vẽ luồng dữ liệu 8 chặng (bắt đủ 3 chặng `NUOC_NGOAI` gồm FaceCheck Singapore, sao lưu Singapore và SDK chưa rõ máy chủ) trong `ngay-06/luong-du-lieu.csv`, lập 8 rủi ro kèm biện pháp và owner nghiệp vụ trong `ngay-06/rui-ro.csv`, và hoàn thiện mục "Bảo vệ dữ liệu cá nhân" trong `capstone/van-hanh/charter-v0.md`.
+- Điều học được: Đồng ý chỉ hợp lệ khi đủ cả 5 điều kiện và tách riêng từng mục đích (không ép buộc như màn hình C hay tick sẵn như màn hình D); khi tính toán xử lý yêu cầu xóa (Y02) bắt buộc phải truy vết qua data lineage để không bỏ sót bản sao ẩn ngoài danh mục chính thức và phân biệt rõ Owner nghiệp vụ với Custodian kỹ thuật.
+
+### @AnK17-UIT
 
 - Việc đã làm:
 - Điều học được:

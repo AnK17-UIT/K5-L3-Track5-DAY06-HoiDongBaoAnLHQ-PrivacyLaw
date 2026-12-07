@@ -1,9 +1,9 @@
 ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
-H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",,,,
-H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,,,,
-H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",,,,
-H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,,,,
-H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,,,,
-H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",,,,
-H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",,,,
-H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,,,,
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,TOI_THIEU,Điểm đón và trả cần để cung cấp đúng chuyến khách đã đặt và tính cước.
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,KHONG_CO,DUNG_MUC_DICH,Khách đặt xe chưa chọn nhận quảng cáo dựa trên lịch sử chuyến.
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,KHONG_CO,TOI_THIEU,Ô bật sẵn chưa thể hiện lựa chọn chủ động và danh bạ còn chứa thông tin của người khác.
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,TRACH_NHIEM,Kiểm tra thẩm quyền và phạm vi văn bản trước khi cung cấp hành trình đúng chuyến được yêu cầu.
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,KHONG_CO,DUNG_MUC_DICH,Định phí bảo hiểm nằm ngoài mục đích đặt xe và việc bán lịch sử chuyến cá nhân chưa có căn cứ cho phép.
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN,Giữ ảnh sau khi tài xế nghỉ chỉ để phòng khi cần không xác định được mục đích hay thời hạn.
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,TOI_THIEU,Mã cơ sở mô tả khâu xử lý chuyến ban đầu. Chỉ dùng số đếm theo quận khi đã loại khả năng xác định lại cá nhân.
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,TOI_THIEU,"Khi SOS báo nguy thực tế, chia sẻ vị trí với người hỗ trợ trong thời gian xử lý sự cố."

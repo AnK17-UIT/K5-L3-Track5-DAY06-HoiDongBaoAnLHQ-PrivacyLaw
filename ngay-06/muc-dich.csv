@@ -1,2 +1,7 @@
 ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+P1,Chống cho mượn tài khoản,THOA_THUAN,tai_xe_id;anh_khuon_mat;ket_qua_khop;thoi_diem_quet,Điều 19 khoản 1 điểm d nếu xác minh danh tính cần thiết cho thỏa thuận với tài xế,Kiểm tra thỏa thuận và cho phép xác minh thủ công trước khi áp dụng
+P2,Phát hiện lái xe nguy hiểm,THOA_THUAN,tai_xe_id;toc_do;gia_toc;diem_an_toan,Chỉ trong phạm vi an toàn chuyến đã thỏa thuận theo Điều 19 khoản 1 điểm d,Chỉ lấy sự kiện trong chuyến và tính tại thiết bị nếu được
+P3,Xếp thứ tự nhận chuyến,KHONG_CO,tai_xe_id;diem_an_toan;muc_uu_tien,Đặc tả chưa chứng minh thỏa thuận bao gồm giảm cuốc theo điểm,Tạm dừng tác động tới thu nhập
+P4,Xét thưởng tháng,KHONG_CO,tai_xe_id;diem_an_toan,Chưa có quy chế thưởng được thông báo và thỏa thuận,Kiểm tra quy chế và cho tài xế sửa điểm sai
+P5,Kỷ luật tài xế,KHONG_CO,tai_xe_id;diem_an_toan,Mục đích kỷ luật cần căn cứ và quy trình riêng,Không dùng một điểm tổng hợp làm bằng chứng duy nhất
+P6,FaceCheck dùng ảnh để cải thiện mô hình,KHONG_CO,anh_khuon_mat,Điều khoản của nhà cung cấp chưa tạo căn cứ sử dụng ảnh của tài xế,Yêu cầu loại bỏ quyền tái sử dụng ảnh trong hợp đồng

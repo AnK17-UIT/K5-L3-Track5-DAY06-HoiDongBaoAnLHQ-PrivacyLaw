@@ -35,5 +35,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @AnK17-UIT
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Đánh giá H1–H8, đối chiếu Y02, kiểm tra bảng 12 dòng, lập bảng mục đích và tổng hợp DPIA từ kết quả luồng và rủi ro. Soạn DPIA capstone về gộp hồ sơ tài xế trùng.
+- Điều học được: Trong bảng 12 chuyến, dù mỗi nhóm có ba người, điểm đến vẫn lộ khi cả ba chuyến trong nhóm đến cùng một bệnh viện.
